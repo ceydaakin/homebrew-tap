@@ -1,6 +1,6 @@
 cask "warden" do
-  version "0.1.0"
-  sha256 "60352c195381e460238785cc22ab06bd6fb362bed430f2dc7355056a682c379b"
+  version "0.1.1"
+  sha256 "3e089cf2d7ffd0f4a548f2c00b50825f6b790495b1442fe995a0f9886d173fc3"
 
   url "https://github.com/ceydaakin/warden/releases/download/v#{version}/warden-v#{version}-macos.zip"
   name "Warden"
